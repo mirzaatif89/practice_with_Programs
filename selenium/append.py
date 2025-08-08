@@ -1,0 +1,11 @@
+file= open('se.txt', 'a+' )
+name= str(input("Enter your name: "))
+file.write(name)
+age= str(input("Enter your age: "))
+file.write(age)
+height= str(input("enter your height: "))
+file.write(height)
+
+file=open('se.txt', 'r')
+print(file.read())
+file.close()
